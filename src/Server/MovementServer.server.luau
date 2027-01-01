@@ -166,7 +166,7 @@ MovementAction.OnServerEvent:Connect(function(player: Player, actionName: any, p
 	end
 
 	for _, otherPlayer in ipairs(Players:GetPlayers()) do
-		if otherPlayer ~= sender then
+		if otherPlayer ~= player then
 			MovementVFX:FireClient(otherPlayer, player, actionName, safePayload)
 		end
 	end
